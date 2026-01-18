@@ -373,6 +373,8 @@ static void cmdline_handle(void)
 
 int board_late_init(void)
 {
+
+run_command("gpio set 6", 0);
 #ifdef CONFIG_ROCKCHIP_SET_ETHADDR
 	rockchip_set_ethaddr();
 #endif
